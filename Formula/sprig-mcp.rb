@@ -1,25 +1,25 @@
 class SprigMcp < Formula
   desc "MCP server that lets AI agents inspect a running Spring Boot application"
   homepage "https://github.com/nyszyedel/sprig-mcp"
-  version "0.8.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v0.8.0/sprig-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "bd3d1501b421990ab7deed635b038bd2ce2df73a2a35668d663bc3ae30b10c1c"
+      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v1.0.0/sprig-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "fe65dd10badc0f76e2b06963ac7a338454fe4f79f23f69f1fe42d3210ce553a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v0.8.0/sprig-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "cc059f4fd945df0eae782a22cca1a979260ce3787b2c89bcff1675389995ddad"
+      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v1.0.0/sprig-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "94efe062932258e352412c63d1355630feffe8556d50b21f95d3384befa9c61e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v0.8.0/sprig-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5ac0ab9a9baa557f50670d5e7defa4e1a7ea56a6a23d2e81ddc4edbfde9f152a"
+      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v1.0.0/sprig-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1ad9518933ac089a71418686d0525abfa4566c36f54fd6f00f9d3bd5892f611a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v0.8.0/sprig-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "91edbac38a13a919fdeccd4f4e9d553d2385074f4b65243f5c749bb675318be7"
+      url "https://github.com/nyszyedel/sprig-mcp/releases/download/v1.0.0/sprig-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8d7f343866d30650efbf6dfdaf451d5af73517bafef24c7eb1bb25038abe8171"
     end
   end
   license "Apache-2.0"
